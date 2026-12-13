@@ -232,7 +232,7 @@ const GAS_URL='https://script.google.com/macros/s/AKfycbxpBLHZBBbaRw7sWQBJ2aT1g3
 const DEFAULT_BRANDS={
   'イルミナ':{maker:'lily',items:['６ヌード','８ヌード','８ビーチ','６オーシャン','１２オーシャン','６サファリ','８サファリ','４ナイトスカイ','６ナイトスカイ','６トワイライト','６ブロッサム','１２オーキッド','イルミナOX6%','イルミナOX3%','ルミナススプレー','６アンバー']},
   'アディクシー':{maker:'lily',items:['３サファイア','７サファイア','１３サファイア','３グレパ','７グレパ','１３グレパ','７シルバー','１３シルバー','７スモトパ','１３スモトパ','７アメジスト','９シルバー','9スモトパ','3コバルトブルー','ペールベージュ','ペールシルバー','ペールラベンダー','ペールブルー','5アメジスト','ブラウン']},
-  'エドル':{maker:'lily',items:['１１ベージュ','１１ブラウン','７パール','１１パール','１１ヴァイオレット','9パール','violet','pink','red','blue','5ブラウン','７ブラウン','７モノトーン','９モノトーン','11モノトーン','9ベージュ']},
+  'エドル':{maker:'lily',items:['１１ベージュ','１１ブラウン','７パール','１１パール','１１ヴァイオレット','9パール','violet','pink','red','blue','5ブラウン','７ブラウン','7モノトーン','9モノトーン','11モノトーン','9ベージュ']},
   'エドルヨヨ':{maker:'lily',items:['ヨヨNeon Lime','ヨヨAqua Blue','ヨヨPink','ヨヨRed','ヨヨOrange','ヨヨBlue','ヨヨViolet','ヨヨGreen','ヨヨイエロー','ヨヨホワイトラベンダー','ヨヨウルトラピンク']},
   'ソフタッチ':{maker:'lily',items:['S６/６８','S６/７']},
   'コレストン':{maker:'lily',items:['８/００','１０/１６','６/５','６/６','６/６８','６/９９']},
@@ -263,7 +263,7 @@ const DEFAULT_BRANDS={
   
 let BRANDS={};
 let selectedStaff=null,quantities={},currentMaker='all',searchQuery='',editMode=false;
-const STORE_KEY='tag_brands_v13';
+const STORE_KEY='tag_brands_v14';
 
 function saveStorage(){try{localStorage.setItem(STORE_KEY,JSON.stringify(BRANDS));}catch(e){}}
 function loadStorage(){
